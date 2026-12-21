@@ -10,7 +10,7 @@ Especialista em **Comunicações Unificadas (VoIP)**, **Infraestrutura de Redes*
   <a href="https://augustosilva182.github.io/Meu-Portifolio/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio_P%C3%BAblico-Acessar-38bdf8?style=for-the-badge&logo=githubpages&logoColor=0f172a&labelColor=0f172a" alt="Portfólio Público" />
   </a>
-  <a href="mailto:tsu.murasaki@gmail.com">
+  <a href="mailto:contatoacs@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-tsu.murasaki%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=0f172a" alt="E-mail" />
   </a>
 </p>
